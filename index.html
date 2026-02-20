@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Krsnaa Collections</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container nav-container">
+        <h2 class="logo">Krsnaa</h2>
+
+        <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <nav class="nav" id="navMenu">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#collections">Collections</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <img src="logo.png" alt="Krsnaa Logo" class="hero-logo">
+        <h1>Elegant & Premium Collections</h1>
+        <p>Style • Grace • Perfection</p>
+        <button onclick="scrollToSection('collections')">Explore Now</button>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <div class="container">
+        <h2>About Krsnaa</h2>
+        <p>
+            Krsnaa Collections brings you premium fashion with elegance and grace.
+            Discover unique designs crafted with passion and perfection.
+        </p>
+    </div>
+</section>
+
+<section class="collections" id="collections">
+    <div class="container">
+        <h2>Our Collections</h2>
+
+        <div class="collection-box">
+            <div class="card">
+                <h3>Traditional Wear</h3>
+                <p>Elegant ethnic designs for special occasions.</p>
+            </div>
+
+            <div class="card">
+                <h3>Casual Wear</h3>
+                <p>Stylish everyday comfort collections.</p>
+            </div>
+
+            <div class="card">
+                <h3>Festive Specials</h3>
+                <p>Premium festive fashion curated specially.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <div class="container">
+        <h2>Contact Us</h2>
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Krsnaa Collections. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
